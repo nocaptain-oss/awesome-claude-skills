@@ -213,6 +213,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Security & Systems
 
+- [archie-link](https://github.com/nocaptain-oss/archie-link) - Network fallback skill: when required foreign research is blocked by DNS pollution, timeouts, or TLS resets, it manages Cloudflare WARP start/stop, verifies connectivity end-to-end, and restores the prior network state. Ships with archie-link-doctor, a read-only network diagnosis skill that produces a health report without touching cookies, credentials, or private keys. *By [@nocaptain-oss](https://github.com/nocaptain-oss)*
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
